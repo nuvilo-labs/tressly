@@ -2,12 +2,12 @@ import { neon } from "@neondatabase/serverless";
 import { drizzle } from "drizzle-orm/neon-http";
 import * as schema from "./schema";
 
-// Crea el cliente SQL de Neon
+// Create the Neon SQL client
 const sql = neon(process.env.DATABASE_URL!);
 
-// Crea el cliente Drizzle con el schema completo
-// Esto te da acceso a la relational API (db.query.appointments.findMany...)
+// Create the Drizzle client with the full schema
+// This gives you access to the relational API (db.query.appointments.findMany...)
 export const db = drizzle(sql, { schema });
 
-// Re-exporta el schema para comodidad
+// Re-export the schema for convenience
 export { schema };

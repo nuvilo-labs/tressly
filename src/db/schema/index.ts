@@ -1,7 +1,7 @@
 // Enums
 export * from "./enums";
 
-// Tablas y relaciones
+// Tables and relationships
 export * from "./stylist";
 export * from "./client";
 export * from "./service";

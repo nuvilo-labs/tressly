@@ -6,7 +6,7 @@ export default async function Home() {
 
   return (
     <main className="p-8">
-      <h1 className="text-2xl font-bold mb-4">💇‍♀️ Pelukitas</h1>
+      <h1 className="text-2xl font-bold mb-4">💇‍♀️ Tressly</h1>
       <h2 className="text-lg mb-2">Servicios disponibles:</h2>
       <ul className="space-y-2">
         {allServices.map((s) => (
