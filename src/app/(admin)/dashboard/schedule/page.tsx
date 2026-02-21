@@ -1,14 +1,19 @@
-export default function SchedulePage() {
+import { getWeeklySchedule } from "@/lib/actions/schedule";
+import { ScheduleEditor } from "./schedule-editor";
+
+export default async function SchedulePage() {
+  const schedule = await getWeeklySchedule();
+
   return (
     <div>
-      <h1 className="text-2xl font-semibold text-stone-900 mb-4">Horario</h1>
-      <div className="bg-white rounded-xl border border-stone-200 p-8 text-center">
-        <p className="text-stone-400 text-lg mb-2">◷</p>
-        <p className="text-stone-500">Próximamente</p>
-        <p className="text-stone-400 text-sm mt-1">
-          Aquí podrás configurar tu horario semanal y excepciones
+      <div className="mb-8">
+        <h1 className="text-2xl font-semibold text-stone-900">Horario semanal</h1>
+        <p className="text-stone-500 text-sm mt-1">
+          Configura tus días y horas de trabajo
         </p>
       </div>
+
+      <ScheduleEditor initialSchedule={schedule} />
     </div>
   );
 }
