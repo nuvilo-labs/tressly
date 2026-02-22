@@ -4,6 +4,7 @@ const navItems = [
   { href: "/dashboard", label: "Inicio", icon: "◉" },
   { href: "/dashboard/services", label: "Servicios", icon: "✂" },
   { href: "/dashboard/schedule", label: "Horario", icon: "◷" },
+  { href: "/dashboard/planner", label: "Planificador", icon: "▤" },
   { href: "/dashboard/appointments", label: "Citas", icon: "▦" },
 ];
 
